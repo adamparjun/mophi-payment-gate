@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mophi - Daily Airdrop Activity</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- ==================== BIO SECTION ==================== -->
+        <div class="bio-section">
+            <div class="header">
+                <h1>🚀 Mophi</h1>
+                <p class="subtitle">Daily Airdrop Activity & Web3 Community</p>
+            </div>
+
+            <div class="bio-content">
+                <div class="avatar">
+                    <img src="https://via.placeholder.com/150" alt="Profile">
+                </div>
+
+                <div class="bio-text">
+                    <h2>Tentang Saya</h2>
+                    <p>
+                        Halo! Saya <strong>Celipto</strong>, passionate tentang Web3 dan airdrop hunting. 
+                        Di sini saya share daily activity, tips, dan opportunity dalam crypto space.
+                    </p>
+                    <p>
+                        🎯 <strong>Token:</strong> $MPI (Mophi Token)<br>
+                        📊 <strong>Fokus:</strong> Airdrop Strategy & Web3 Education<br>
+                        🔗 <strong>Community:</strong> Join untuk daily updates
+                    </p>
+                </div>
+            </div>
+
+            <!-- ==================== PAYMENT SECTION ==================== -->
+            <div class="payment-section">
+                <h2>🔓 Unlock Daily Activity</h2>
+                
+                <!-- Wallet Status -->
+                <div class="wallet-status">
+                    <p id="wallet-status-text">Koneksi ke MetaMask untuk mulai</p>
+                    <button id="connect-wallet-btn" class="btn btn-primary">
+                        🦊 Hubungkan MetaMask
+                    </button>
+                </div>
+
+                <!-- Price Info -->
+                <div class="price-info">
+                    <div class="price-card">
+                        <h3>Harga Akses</h3>
+                        <p class="price-amount">
+                            <span id="price-amount">100</span> $MPI
+                        </p>
+                        <p class="price-desc">
+                            Bayar dengan token $MPI untuk akses link linktree
+                        </p>
+                    </div>
+
+                    <div class="price-card">
+                        <h3>Your Balance</h3>
+                        <p class="balance-amount" id="balance-display">
+                            -
+                        </p>
+                        <p class="price-desc">
+                            Saldo $MPI di wallet Anda
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Payment Button -->
+                <button id="pay-button" class="btn btn-success btn-large">
+                    💳 Bayar dengan $MPI & Unlock
+                </button>
+
+                <!-- Payment Status -->
+                <div id="payment-status" class="payment-status hidden">
+                    <p id="status-text"></p>
+                </div>
+
+                <!-- Link Unlock (Hidden by default) -->
+                <div id="unlock-section" class="unlock-section hidden">
+                    <div class="unlock-box">
+                        <h2>✅ Pembayaran Berhasil!</h2>
+                        <p>Akses ke daily activity Anda sudah dibuka!</p>
+                        
+                        <a href="https://linktr.ee/celipto1" target="_blank" class="btn btn-unlock">
+                            📱 Buka Linktree (Daily Activity)
+                        </a>
+
+                        <p class="unlock-note">
+                            Klik tombol di atas untuk akses semua daily airdrop activity saya
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ==================== INFO SECTION ==================== -->
+            <div class="info-section">
+                <h3>ℹ️ Informasi</h3>
+                <ul class="info-list">
+                    <li>✅ Koneksi aman dengan MetaMask</li>
+                    <li>✅ Pembayaran langsung ke blockchain Sepolia</li>
+                    <li>✅ Tidak ada hidden charges</li>
+                    <li>✅ Token langsung masuk ke wallet saya</li>
+                    <li>✅ Akses seumur hidup (1x bayar selamanya)</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- Include Web3 Library -->
+    <script src="https://cdn.jsdelivr.net/npm/web3@1.10.0/dist/web3.min.js"></script>
+    
+    <!-- Include ABI -->
+    <script src="abi.json"></script>
+    
+    <!-- Include Script Kita -->
+    <script src="script.js"></script>
+</body>
+</html>
